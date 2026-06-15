@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>홈페이지 서비스 일시 중지 안내 | 대한법률구조공단</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #dce9f5;
+      --card-bg: #ffffff;
+      --blue-dark: #1a4f8a;
+      --blue-mid: #2e72c2;
+      --blue-light: #5b9bd5;
+      --accent-red: #d63031;
+      --accent-bar: #4a7ec7;
+      --text-main: #2c3e50;
+      --text-sub: #555e6d;
+      --text-light: #7f8c9a;
+      --bar-bg: #4a7ec7;
+      --bar-text: #ffffff;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Noto Sans KR', sans-serif;
+      background: var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 24px 16px;
+    }
+
+    .wrapper {
+      width: 100%;
+      max-width: 680px;
+    }
+
+    /* ── 카드 ── */
+    .card {
+      background: var(--card-bg);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 40px rgba(30, 70, 130, 0.13);
+    }
+
+    /* ── 헤더 배너 ── */
+    .header {
+      background: linear-gradient(135deg, #c8dff5 0%, #dceeff 100%);
+      padding: 36px 40px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      position: relative;
+    }
+
+    .header-icons {
+      display: flex;
+      align-items: flex-end;
+      gap: 12px;
+    }
+
+    .icon-figure {
+      font-size: 52px;
+      line-height: 1;
+      filter: drop-shadow(0 2px 4px rgba(0,0,0,0.08));
+      animation: float 3s ease-in-out infinite;
+    }
+    .icon-figure:last-child {
+      animation-delay: 1.5s;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50%       { transform: translateY(-6px); }
+    }
+
+    .header-title {
+      text-align: center;
+    }
+
+    .header-title .line1 {
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--blue-dark);
+      letter-spacing: -0.5px;
+      line-height: 1.25;
+    }
+
+    .header-title .line2 {
+      font-size: 30px;
+      font-weight: 900;
+      color: var(--accent-red);
+      letter-spacing: -0.5px;
+      line-height: 1.25;
+    }
+
+    /* ── 본문 ── */
+    .body {
+      padding: 36px 40px 28px;
+      text-align: center;
+    }
+
+    .body p {
+      font-size: 16px;
+      color: var(--text-main);
+      line-height: 1.9;
+      word-break: keep-all;
+    }
+
+    .body .intro {
+      font-size: 17px;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .body .reason {
+      margin-bottom: 20px;
+    }
+
+    .body .apology {
+      color: var(--text-sub);
+    }
+
+    /* 구분선 */
+    .divider {
+      width: 40px;
+      height: 3px;
+      background: var(--blue-light);
+      border-radius: 2px;
+      margin: 0 auto 20px;
+    }
+
+    /* ── 일시 바 ── */
+    .datetime-bar {
+      background: var(--bar-bg);
+      color: var(--bar-text);
+      padding: 14px 24px;
+      text-align: center;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+    }
+
+    .datetime-bar .label {
+      font-size: 13px;
+      font-weight: 500;
+      opacity: 0.85;
+      margin-bottom: 4px;
+      letter-spacing: 0.5px;
+    }
+
+    /* ── 주석 ── */
+    .footnote {
+      padding: 14px 24px 18px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-light);
+      background: #f7fafd;
+      border-top: 1px solid #e4edf6;
+    }
+
+    /* ── 반응형 ── */
+    @media (max-width: 480px) {
+      .header { padding: 28px 20px 22px; flex-direction: column; gap: 12px; }
+      .header-title .line1 { font-size: 22px; }
+      .header-title .line2 { font-size: 24px; }
+      .icon-figure { font-size: 40px; }
+      .body { padding: 28px 20px 20px; }
+      .body p { font-size: 15px; }
+      .datetime-bar { font-size: 15px; padding: 13px 16px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .icon-figure { animation: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="card">
+
+      <!-- 헤더 -->
+      <div class="header">
+        <div class="header-icons">
+          <span class="icon-figure">📢</span>
+        </div>
+        <div class="header-title">
+          <div class="line1">홈페이지 서비스</div>
+          <div class="line2">일시 중지 안내</div>
+        </div>
+        <div class="header-icons">
+          <span class="icon-figure">🙆</span>
+        </div>
+      </div>
+
+      <!-- 본문 -->
+      <div class="body">
+        <p class="intro">대한법률구조공단 홈페이지를 방문해 주셔서 감사합니다.</p>
+        <div class="divider"></div>
+        <p class="reason">
+          공단에서 운영중인 홈페이지 시스템의 예방정비<br />
+          작업 관계로 서비스를 일시 중지합니다.
+        </p>
+        <p class="apology">
+          이용에 불편을 드려 대단히 죄송합니다.<br />
+          더 나은 서비스로 보답하겠습니다.
+        </p>
+      </div>
+
+      <!-- 서비스 중단 일시 바 -->
+      <div class="datetime-bar">
+        <div class="label">서비스 중단 일시</div>
+        2026.07.16(목) 18:30 &nbsp;~&nbsp; 07.19(일) 22:00
+      </div>
+
+      <!-- 주석 -->
+      <div class="footnote">
+        ※ 서비스 일시 중지 시간은 작업 상황에 따라 변경될 수 있습니다.
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
